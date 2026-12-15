@@ -1,0 +1,6 @@
+{
+  "name": "Nosso Girassol — Nossa História e Memórias",
+  "description": "Um site-presente romântico com girassóis, flores, galeria de fotos do casal e linha do tempo interativa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
